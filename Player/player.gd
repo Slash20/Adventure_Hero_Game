@@ -56,17 +56,8 @@ func move_state():
 		
 	elif direction == 1:
 		$AnimatedSprite2D.flip_h = false
-
-
-func attack_state():
-	velocity.x = 0
-	anim.play("Attack")
-	await anim.animation_finished
-	attack_freeze()
-	state = MOVE
 	
-func attack_freeze():
-	attack_cooldown = true
-	await get_tree().create_timer(0.3).timeout
-	attack_cooldown = false
-	
+	# Временный тест: отнимаем 10 HP при нажатии стрелки вниз
+	if Input.is_action_just_pressed("ui_down"):
+		health -= 10
+	move_and_slide()

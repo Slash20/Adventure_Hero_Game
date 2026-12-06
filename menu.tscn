@@ -7,17 +7,17 @@
 script = ExtResource("1_ouk20")
 
 [node name="Play" type="Button" parent="." unique_id=281163247]
-offset_left = 489.0
-offset_top = 139.0
-offset_right = 746.0
-offset_bottom = 277.0
+offset_left = 443.0
+offset_top = 171.0
+offset_right = 700.0
+offset_bottom = 309.0
 text = "Play"
 
 [node name="Quit" type="Button" parent="." unique_id=351145104]
-offset_left = 488.0
-offset_top = 306.0
-offset_right = 745.0
-offset_bottom = 430.0
+offset_left = 442.0
+offset_top = 338.0
+offset_right = 699.0
+offset_bottom = 462.0
 text = "Quit"
 
 [node name="BG" parent="." unique_id=1481254032 instance=ExtResource("2_mae5d")]
